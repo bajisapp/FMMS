@@ -1,0 +1,231 @@
+.bgimage {
+  background-image: url('/login-screen.jpg'); /* from public folder */
+  background-size: cover;       /* make it cover the div */
+  background-position: center;  /* center the image */
+  background-repeat: no-repeat;
+  height: 100%;                 /* make sure it fills the container */
+}
+.bgimageregister {
+  background-image: url('/loginbackground.jpg'); /* from public folder */
+  background-size: cover;       /* make it cover the div */
+  background-position: center;  /* center the image */
+  background-repeat: no-repeat;
+  height: 100%;                 /* make sure it fills the container */
+}
+.loginscreenlogo {
+  height: 80px;
+  margin-top: 30px;
+
+}
+.logindesign {
+  padding: 10%;
+  background-color: #fff6e9;
+  height: 100vh;
+}
+.logininstyle {
+  border: 1px solid #f5ba42 !important;
+}
+.loginlogostyle {
+  align-items: center;
+  text-align: center;
+}
+.loginbnstyle
+{
+  background-color: #000;
+}
+/* Input icon */
+.login-input-icon {
+  position: absolute;
+  top: 45px;
+  left: 15px;
+  color: #6c757d;
+  font-size: 16px;
+}
+
+/* Input padding fix */
+.logininstyle {
+  height: 45px;
+  border-radius: 6px;
+}
+
+/* Login button */
+.loginbnstyle {
+  width: 100%;
+  height: 45px;
+
+   background-color: #412403;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.loginbnstyle:hover {
+   background-color: #030c1a;
+}
+.reglinkstyle
+{
+  font-weight: bold;
+  color: #412403;
+}
+.iconcolor
+{
+   color: #412403;
+}
+.login-card {
+   
+    border-radius: 12px;
+    width: 100%;
+    max-width: 460px;
+    padding: 30px;
+    box-shadow: 0 4px 15px #0000001a;
+      background-color: #f8f8f8;
+}
+.login-right {
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #14161a;
+  border-right: 1px solid #eee;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  background-color: #111; /* dark */
+  overflow-y: auto;
+}
+.bgsidebar
+{
+   background-color: #14161a;
+}
+/* Logo */
+.sidebar-logo h5 {
+  font-size: 18px;
+}
+
+/* Menu links */
+.sidebar-menu .nav-link {
+  color: #ffffff;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+  font-weight: 300;
+  font-size: 18px;
+}
+
+.sidebar-menu .nav-link svg {
+  margin-right: 10px;
+}
+
+/* Active menu */
+.sidebar-menu .nav-link.active {
+  
+  color: #ffffff;
+}
+
+/* Hover */
+.sidebar-menu .nav-link:hover {
+  background-color: #000000;
+}
+/* STEP 1: REMOVE BOOTSTRAP BLUE LINK COLOR */
+.sidebar-menu .nav-link,
+.sidebar-menu .nav-link:hover,
+.sidebar-menu .nav-link:focus,
+.sidebar-menu .nav-link:active,
+.sidebar-menu .nav-link:visited {
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+.icon-text
+{
+    color: #f3b941;
+}
+.bgcolordashboard
+{
+  background-color: #fbf9f0;
+}
+.bgcard
+{
+  background-color: #fff;
+  box-shadow: #14161a;
+  border: 1px solid #fae0ac;
+  border-radius: 15px;
+  padding: 10px;
+}
+.icon-text-dash
+{
+  background-color: #f3b941;
+  color: #fff;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+}
+.icon-circle {
+  width: 55px;
+  height: 55px;
+  border-radius: 20%;
+  background-color: #f3b941;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+}
+.dash-text span {
+  font-size: 13px;
+  color: #666;
+}
+.bg-success
+{
+  background-color: #009688 !important;
+}
+.card-img-top
+{
+  border-top-left-radius: 15px !important;
+  border-top-right-radius: 15px !important;
+}
+
+.active>.page-link, .page-link.active {
+    z-index: 3;
+    color: var(--bs-pagination-active-color);
+    background-color: var(--toastify-color-dark) !important;
+    border-color: var(--toastify-color-dark) !important;
+}
+.imgcategory
+{
+  border-radius: 25%;
+}
+
+.image-preview {
+  width: 100%;
+  height: 150px;
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #f9f9f9;
+}
+
+.image-preview img {
+  max-width: 100%;
+  max-height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+.image-preview span {
+  color: #999;
+  font-size: 14px;
+}
+.bg-designportal
+{
+  background-color: #faecd9;
+}
