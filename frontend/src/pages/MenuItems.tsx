@@ -348,7 +348,7 @@ const categoryMap = categories.reduce((acc: any, cat: any) => {
     </select>
   </div>
 </div>
-
+<div className="table-responsive">
           <table className="table table-bordered">
             <thead>
               <tr>
@@ -371,7 +371,7 @@ const categoryMap = categories.reduce((acc: any, cat: any) => {
     {categoryMap[item.categoryId] || "-"}
   </td>
 
-                  <td>
+                  <td style={{ whiteSpace: "nowrap" }}>
                     {item.createdDate
                       ? new Date(item.createdDate).toLocaleString("en-IN", {
                           day: "2-digit",
@@ -395,7 +395,7 @@ const categoryMap = categories.reduce((acc: any, cat: any) => {
                     )}
                   </td>
 
-                  <td>
+                  <td style={{ whiteSpace: "nowrap" }}>
                     <button
                       className="btn btn-sm btn-warning me-2"
                       onClick={() => editItem(item)}
@@ -414,7 +414,7 @@ const categoryMap = categories.reduce((acc: any, cat: any) => {
               ))}
             </tbody>
           </table>
-
+</div>
           <div className="d-flex justify-content-center mt-3">
   <button
     className="btn btn-sm btn-secondary me-2"

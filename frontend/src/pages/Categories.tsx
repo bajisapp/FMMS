@@ -260,7 +260,7 @@ function Categories() {
             value={search}
             onChange={(e) => setSearch(e.target.value)}
           />
-
+<div className="table-responsive">
           <table className="table table-bordered">
             <thead>
               <tr>
@@ -292,7 +292,7 @@ function Categories() {
                     )}
                   </td>
                  <td>{cat.createdBy}</td>
-              <td>
+              <td style={{ whiteSpace: "nowrap" }}>
   {new Date(cat.createdDate).toLocaleString("en-IN", {
     day: "2-digit",
     month: "short",
@@ -302,7 +302,7 @@ function Categories() {
     hour12: true
   })}
 </td>
-                  <td>
+                  <td style={{ whiteSpace: "nowrap" }}>
                     <button
                       className="btn btn-sm btn-warning"
                       onClick={() => handleEdit(cat)}
@@ -320,7 +320,7 @@ function Categories() {
               ))}
             </tbody>
           </table>
-
+</div>
           <div className="d-flex justify-content-end">
             <button
               className="btn btn-secondary btn-sm me-2"

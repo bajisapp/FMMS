@@ -95,7 +95,6 @@
   border-right: 1px solid #eee;
   top: 0;
   left: 0;
-  height: 100vh;
   background-color: #111; /* dark */
   overflow-y: auto;
 }
@@ -228,4 +227,28 @@
 .bg-designportal
 {
   background-color: #faecd9;
+}
+
+/* Mobile screens */
+@media (max-width: 576px) {
+  .loginscreenlogo {
+    height: 50px;
+    margin-top: 20px; /* optional */
+  }
+}
+
+/* Desktop sidebar full height */
+@media (min-width: 768px) {
+  .sidebar {
+    height: 100vh;
+  }
+}
+
+/* Mobile sidebar auto height */
+@media (max-width: 767px) {
+  .sidebar {
+    height: auto;
+    max-height: 70vh;   /* 👈 very important */
+    overflow-y: auto;
+  }
 }

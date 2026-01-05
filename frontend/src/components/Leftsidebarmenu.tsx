@@ -18,7 +18,7 @@ import {
 import { NavLink, useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
 
-function Leftsidebarmenu() {
+function Leftsidebarmenu({ closeSidebar }) {
 
   const navigate = useNavigate();
 
@@ -30,7 +30,7 @@ function Leftsidebarmenu() {
 
 
   return (
-    <div className="sidebar vh-100 p-3">
+    <div className="sidebar p-3">
 
       {/* ===== LOGO SECTION ===== */}
       <div className="sidebar-logo mb-4 d-flex align-items-center gap-2">
@@ -46,20 +46,21 @@ function Leftsidebarmenu() {
    <ul className="nav flex-column sidebar-menu">
 
   <li className="nav-item">
-      <NavLink to="/dashboard/dashboardhome" className="nav-link">
+      <NavLink to="/dashboard/dashboardhome" className="nav-link"
+        onClick={closeSidebar}>
       <BiGridAlt size={20} className="icon-text" /> <span>Dashboard</span>
     </NavLink>
   </li>
 
   <li className="nav-item">
-       <NavLink to="/dashboard/categories" className="nav-link">
+       <NavLink to="/dashboard/categories" className="nav-link"        onClick={closeSidebar}>
          <BiFoodMenu size={20} className="icon-text" /> <span>Categories</span>
       </NavLink>
   </li>
 
   <li className="nav-item">
 
-        <NavLink to="/dashboard/menuitems"   className="nav-link">
+        <NavLink to="/dashboard/menuitems"   className="nav-link"        onClick={closeSidebar}>
        <BiPackage size={20} className="icon-text" /> <span>Menu Items</span>
        </NavLink>
    
